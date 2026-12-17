@@ -81,7 +81,7 @@ window.Convoy = (() => {
     finishTimer = setTimeout(() => {
       layer.style.visibility = 'hidden';
       layer.style.pointerEvents = 'none';
-    }, reducedMotion.matches ? 1 : 500);
+    }, reducedMotion.matches ? 300 : 500);
   }
   // profile.riv is btn-ui with only the two hamburger glyph fills hidden.
   // Keep the original animation inputs independent from the menu's click state.
